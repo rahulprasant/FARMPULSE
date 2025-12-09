@@ -1,0 +1,157 @@
+{% extends "base.html" %}
+
+{% block title %}Login{% endblock %}
+
+{% block content %}
+<div class="auth-page">
+    <div class="auth-container">
+        <a href="/" class="back-link" data-testid="link-back-home">← Back to Home</a>
+        
+        <div class="auth-card">
+            <div class="auth-header">
+                <h1 data-testid="text-auth-title">Welcome Back</h1>
+                <p>Enter your credentials to access your dashboard</p>
+            </div>
+            
+            <div class="auth-tabs">
+                <button class="tab-btn active" data-role="farmer" data-testid="tab-farmer">
+                    <span class="tab-icon">🌾</span> Farmer
+                </button>
+                <button class="tab-btn" data-role="distributor" data-testid="tab-distributor">
+                    <span class="tab-icon">🚚</span> Distributor
+                </button>
+                <button class="tab-btn" data-role="consumer" data-testid="tab-consumer">
+                    <span class="tab-icon">🛒</span> Consumer
+                </button>
+            </div>
+            
+            <form id="authForm" class="auth-form">
+                <input type="hidden" id="roleInput" name="role" value="farmer">
+                
+                <div id="registerFields" style="display: none;">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" data-testid="input-name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone (optional)</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+1 234 567 8900" data-testid="input-phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="location">Location (optional)</label>
+                        <input type="text" id="location" name="location" placeholder="City, State" data-testid="input-location">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required data-testid="input-email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" required data-testid="input-password">
+                </div>
+                
+                <div id="errorMessage" class="error-message" style="display: none;" data-testid="text-error"></div>
+                
+                <button type="submit" class="btn btn-primary btn-full" id="submitBtn" data-testid="button-submit">
+                    Login
+                </button>
+                
+                <div class="auth-toggle">
+                    <span id="toggleText">Don't have an account?</span>
+                    <button type="button" id="toggleBtn" class="link-btn" data-testid="button-toggle-auth">Register</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const tabs = document.querySelectorAll('.tab-btn');
+    const roleInput = document.getElementById('roleInput');
+    const form = document.getElementById('authForm');
+    const registerFields = document.getElementById('registerFields');
+    const submitBtn = document.getElementById('submitBtn');
+    const toggleBtn = document.getElementById('toggleBtn');
+    const toggleText = document.getElementById('toggleText');
+    const errorMessage = document.getElementById('errorMessage');
+    
+    let isLoginMode = true;
+    
+    // Check URL for role parameter
+    const urlParams = new URLSearchParams(window.location.search);
+    const roleParam = urlParams.get('role');
+    if (roleParam && ['farmer', 'distributor', 'consumer'].includes(roleParam)) {
+        roleInput.value = roleParam;
+        tabs.forEach(t => t.classList.remove('active'));
+        document.querySelector(`[data-role="${roleParam}"]`).classList.add('active');
+    }
+    
+    // Tab switching
+    tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            tabs.forEach(t => t.classList.remove('active'));
+            tab.classList.add('active');
+            roleInput.value = tab.dataset.role;
+        });
+    });
+    
+    // Toggle login/register
+    toggleBtn.addEventListener('click', () => {
+        isLoginMode = !isLoginMode;
+        registerFields.style.display = isLoginMode ? 'none' : 'block';
+        submitBtn.textContent = isLoginMode ? 'Login' : 'Create Account';
+        toggleText.textContent = isLoginMode ? "Don't have an account?" : "Already have an account?";
+        toggleBtn.textContent = isLoginMode ? 'Register' : 'Login';
+        errorMessage.style.display = 'none';
+    });
+    
+    // Form submission
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        errorMessage.style.display = 'none';
+        
+        const formData = {
+            email: document.getElementById('email').value,
+            password: document.getElementById('password').value,
+            role: roleInput.value
+        };
+        
+        if (!isLoginMode) {
+            formData.name = document.getElementById('name').value;
+            formData.phone = document.getElementById('phone').value || null;
+            formData.location = document.getElementById('location').value || null;
+        }
+        
+        const endpoint = isLoginMode ? '/api/auth/login' : '/api/auth/register';
+        
+        try {
+            const response = await fetch(endpoint, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(formData)
+            });
+            
+            const data = await response.json();
+            
+            if (!response.ok) {
+                errorMessage.textContent = data.message || 'An error occurred';
+                errorMessage.style.display = 'block';
+                return;
+            }
+            
+            // Redirect to dashboard
+            window.location.href = `/dashboard/${data.role}`;
+        } catch (error) {
+            errorMessage.textContent = 'Network error. Please try again.';
+            errorMessage.style.display = 'block';
+        }
+    });
+});
+</script>
+{% endblock %}
