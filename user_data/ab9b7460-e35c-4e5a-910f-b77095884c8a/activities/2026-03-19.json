@@ -1,0 +1,89 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-03-19T01:49:54.584123+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-03-19T07:19:54.734943",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-03-19T01:59:14.914644+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-03-19T07:29:15.048948",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-add-products",
+    "timestamp": "2026-03-19T07:29:17.967511",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-03-19T07:29:19.360795",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-inventory",
+    "timestamp": "2026-03-19T07:29:27.745710",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-farmers-marketplace",
+    "timestamp": "2026-03-19T07:29:29.139400",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-my-orders",
+    "timestamp": "2026-03-19T07:29:32.478747",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-analytics",
+    "timestamp": "2026-03-19T07:29:35.211956",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "view_analytics",
+    "details": {},
+    "page": "/dashboard/distributor/ai-insights",
+    "timestamp": "2026-03-19T07:30:13.436982",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-ai-insights",
+    "timestamp": "2026-03-19T07:30:13.790529",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-profile",
+    "timestamp": "2026-03-19T07:30:29.031009",
+    "ip_address": "127.0.0.1"
+  }
+]

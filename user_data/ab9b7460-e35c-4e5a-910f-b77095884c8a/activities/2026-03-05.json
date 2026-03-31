@@ -1,0 +1,37 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-03-05T15:20:23.982184+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-03-05T15:36:28.629380+00:00",
+    "role": "admin"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-03-05T15:36:30.844542+00:00",
+    "role": "admin"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-03-05T15:40:21.844439+00:00",
+    "role": "admin"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-03-05T15:40:34.357485+00:00",
+    "role": "admin"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-03-05T15:41:03.914073+00:00",
+    "role": "admin"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-03-05T15:41:04.556391+00:00",
+    "role": "admin"
+  }
+]

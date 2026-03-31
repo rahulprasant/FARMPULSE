@@ -1,0 +1,11 @@
+{
+  "inventory": [],
+  "suppliers": [],
+  "deliveryRoutes": [],
+  "businessDetails": {
+    "companyName": "SRP",
+    "gstin": "",
+    "serviceArea": "mettur"
+  },
+  "createdAt": "2026-01-04T11:48:33.110488+00:00"
+}

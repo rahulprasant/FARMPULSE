@@ -1,0 +1,126 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-01-08T03:52:48.316766+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-01-08T09:22:48.486886",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-01-08T09:23:17.801303",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-01-08T09:23:45.640961",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-add-products",
+    "timestamp": "2026-01-08T09:23:51.618122",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-01-08T09:24:01.049056",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-inventory",
+    "timestamp": "2026-01-08T09:24:02.769199",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-01-08T09:24:30.388838",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-add-products",
+    "timestamp": "2026-01-08T09:24:31.492262",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-01-08T09:24:32.039573",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-01-08T09:40:43.246291",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-01-08T09:57:12.774878",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-01-08T09:57:14.700528",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-01-08T09:57:15.080718",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-add-products",
+    "timestamp": "2026-01-08T09:57:33.658273",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-01-08T09:57:36.552394",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-add-products",
+    "timestamp": "2026-01-08T09:57:38.372056",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-01-08T09:58:01.582375",
+    "ip_address": "127.0.0.1"
+  }
+]

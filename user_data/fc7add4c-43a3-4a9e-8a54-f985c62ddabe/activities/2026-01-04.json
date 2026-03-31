@@ -1,0 +1,163 @@
+[
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-ai-insights",
+    "timestamp": "2026-01-04T18:03:40.983802",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2026-01-04T18:03:42.387824",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2026-01-04T18:03:42.961632",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-sell",
+    "timestamp": "2026-01-04T18:03:43.634776",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-market",
+    "timestamp": "2026-01-04T18:04:19.978120",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2026-01-04T18:04:25.449783",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-place",
+    "timestamp": "2026-01-04T18:11:11.467987",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-04T12:41:51.944983+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-place",
+    "timestamp": "2026-01-04T18:12:02.142578",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-ai-insights",
+    "timestamp": "2026-01-04T18:12:24.293363",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-place",
+    "timestamp": "2026-01-04T18:12:31.683945",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2026-01-04T18:12:32.692424",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2026-01-04T18:22:45.050460",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-04T12:53:15.203875+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-04T12:53:41.890989+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2026-01-04T18:23:48.389771",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2026-01-04T18:45:21.332155",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2026-01-04T18:55:54.684541",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2026-01-04T19:26:30.694706",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-04T14:12:59.031901+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-04T14:13:04.265675+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2026-01-04T19:43:04.359893",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-04T14:13:08.083345+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-04T14:13:09.384491+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2026-01-04T19:43:09.480674",
+    "ip_address": "127.0.0.1"
+  }
+]

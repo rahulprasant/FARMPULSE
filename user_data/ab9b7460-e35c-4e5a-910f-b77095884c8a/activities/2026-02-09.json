@@ -1,0 +1,182 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-02-09T04:45:11.650929+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-09T10:15:11.741163",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-09T10:15:43.961407",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-add-products",
+    "timestamp": "2026-02-09T10:15:45.954826",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-09T10:15:54.800698",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-add-products",
+    "timestamp": "2026-02-09T10:15:56.499127",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-09T10:16:10.737625",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-inventory",
+    "timestamp": "2026-02-09T10:16:33.681516",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-farmers-marketplace",
+    "timestamp": "2026-02-09T10:16:42.142732",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-my-orders",
+    "timestamp": "2026-02-09T10:16:45.399996",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-analytics",
+    "timestamp": "2026-02-09T10:16:47.321622",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "view_analytics",
+    "details": {},
+    "page": "/dashboard/distributor/ai-insights",
+    "timestamp": "2026-02-09T10:16:51.252284",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-ai-insights",
+    "timestamp": "2026-02-09T10:16:51.267377",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-09T10:16:52.695666",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-profile",
+    "timestamp": "2026-02-09T10:16:52.716417",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-09T10:17:47.225453",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-add-products",
+    "timestamp": "2026-02-09T10:17:47.953916",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-09T10:17:54.541453",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-09T10:20:56.754213",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-add-products",
+    "timestamp": "2026-02-09T10:20:58.204966",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-09T10:20:59.419811",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-inventory",
+    "timestamp": "2026-02-09T10:21:00.028004",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-farmers-marketplace",
+    "timestamp": "2026-02-09T10:21:00.583985",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-my-orders",
+    "timestamp": "2026-02-09T10:21:02.170992",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-analytics",
+    "timestamp": "2026-02-09T10:21:02.924093",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-analytics",
+    "timestamp": "2026-02-09T10:25:09.844155",
+    "ip_address": "127.0.0.1"
+  }
+]

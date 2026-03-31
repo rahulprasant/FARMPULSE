@@ -1,0 +1,512 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T02:26:14.187753+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "login",
+    "details": {
+      "role": "distributor"
+    },
+    "page": "/login/distributor",
+    "timestamp": "2026-02-18T07:56:14.303287",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-18T07:56:14.487765",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T02:27:21.480754+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "login",
+    "details": {
+      "role": "distributor"
+    },
+    "page": "/login/distributor",
+    "timestamp": "2026-02-18T07:57:21.583261",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-18T07:57:23.619233",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-18T07:57:33.858643",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T14:39:31.514896+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T15:38:56.737985+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-02-18T21:08:57.144951",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-18T21:08:57.168166",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-18T21:09:07.044688",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-trends",
+    "timestamp": "2026-02-18T21:09:12.876968",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-02-18T21:09:13.957762",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-18T21:09:19.774314",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T15:40:58.883679+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-18T21:10:59.262679",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-18T21:11:04.135887",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T15:54:46.027812+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-18T21:24:46.204837",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T16:12:19.804797+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-02-18T21:42:20.385182",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-18T21:42:20.462256",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-my-orders",
+    "timestamp": "2026-02-18T21:46:35.833265",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-profile",
+    "timestamp": "2026-02-18T21:46:58.664014",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "companyName",
+        "createdAt",
+        "email",
+        "gstin",
+        "id",
+        "isVerified",
+        "lastLogin",
+        "locationLat",
+        "locationLng",
+        "name",
+        "preferences",
+        "profileData",
+        "role",
+        "stats",
+        "updatedAt",
+        "upiId"
+      ]
+    },
+    "timestamp": "2026-02-18T21:47:35.217777"
+  },
+  {
+    "action": "update_profile",
+    "details": {},
+    "page": "/dashboard/distributor/profile",
+    "timestamp": "2026-02-18T21:47:35.626295",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "companyName",
+        "createdAt",
+        "email",
+        "gstin",
+        "id",
+        "isVerified",
+        "lastLogin",
+        "locationLat",
+        "locationLng",
+        "name",
+        "preferences",
+        "role",
+        "updatedAt",
+        "upiId"
+      ]
+    },
+    "timestamp": "2026-02-18T21:48:00.891053"
+  },
+  {
+    "action": "update_profile",
+    "details": {},
+    "page": "/dashboard/distributor/profile",
+    "timestamp": "2026-02-18T21:48:01.141949",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T17:09:35.032698+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T17:24:04.864023+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-18T22:54:04.997241",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T22:54:08.959541",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-profile",
+    "timestamp": "2026-02-18T22:54:08.995277",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:10:05.962657",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:10:24.993395",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:26:33.974419",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-profile",
+    "timestamp": "2026-02-18T23:27:26.894520",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "companyName",
+        "createdAt",
+        "email",
+        "gstin",
+        "id",
+        "isVerified",
+        "lastLogin",
+        "locationLat",
+        "locationLng",
+        "name",
+        "preferences",
+        "profileData",
+        "role",
+        "stats",
+        "updatedAt",
+        "upiId",
+        "pickupAddress",
+        "pickupLat",
+        "pickupLng"
+      ]
+    },
+    "timestamp": "2026-02-18T23:28:08.136236"
+  },
+  {
+    "action": "update_profile",
+    "details": {},
+    "page": "/dashboard/distributor/profile",
+    "timestamp": "2026-02-18T23:28:08.492078",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-18T23:28:38.822030",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-profile",
+    "timestamp": "2026-02-18T23:36:23.538617",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-profile",
+    "timestamp": "2026-02-18T23:36:32.765921",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "companyName",
+        "createdAt",
+        "email",
+        "gstin",
+        "id",
+        "isVerified",
+        "lastLogin",
+        "locationLat",
+        "locationLng",
+        "name",
+        "preferences",
+        "profileData",
+        "role",
+        "stats",
+        "updatedAt",
+        "upiId",
+        "pickupAddress",
+        "pickupLat",
+        "pickupLng"
+      ]
+    },
+    "timestamp": "2026-02-18T23:37:06.223797"
+  },
+  {
+    "action": "update_profile",
+    "details": {},
+    "page": "/dashboard/distributor/profile",
+    "timestamp": "2026-02-18T23:37:06.263644",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:40:02.993737",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:45:07.976811",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "avatarUrl",
+        "bio",
+        "companyName",
+        "createdAt",
+        "deliveryAddress",
+        "deliveryLat",
+        "deliveryLng",
+        "email",
+        "farmSize",
+        "farmType",
+        "gstin",
+        "id",
+        "isVerified",
+        "lastLogin",
+        "location",
+        "locationLat",
+        "locationLng",
+        "name",
+        "phone",
+        "preferences",
+        "profileData",
+        "role",
+        "stats",
+        "updatedAt",
+        "upiId",
+        "pickupAddress",
+        "pickupLat",
+        "pickupLng"
+      ]
+    },
+    "timestamp": "2026-02-18T23:47:10.332881"
+  },
+  {
+    "action": "update_profile",
+    "details": {},
+    "page": "/dashboard/distributor/profile",
+    "timestamp": "2026-02-18T23:47:10.586440",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:50:43.026577",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T18:28:23.400252+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-18T23:58:23.490630",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:58:28.510714",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-profile",
+    "timestamp": "2026-02-18T23:58:28.810298",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "avatarUrl",
+        "bio",
+        "companyName",
+        "createdAt",
+        "deliveryAddress",
+        "deliveryLat",
+        "deliveryLng",
+        "email",
+        "farmSize",
+        "farmType",
+        "gstin",
+        "id",
+        "isVerified",
+        "lastLogin",
+        "location",
+        "locationLat",
+        "locationLng",
+        "name",
+        "phone",
+        "preferences",
+        "profileData",
+        "role",
+        "stats",
+        "updatedAt",
+        "upiId"
+      ]
+    },
+    "timestamp": "2026-02-18T23:58:51.496348"
+  },
+  {
+    "action": "update_profile",
+    "details": {},
+    "page": "/dashboard/distributor/profile",
+    "timestamp": "2026-02-18T23:58:51.840570",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-18T23:59:29.151860",
+    "ip_address": "127.0.0.1"
+  }
+]

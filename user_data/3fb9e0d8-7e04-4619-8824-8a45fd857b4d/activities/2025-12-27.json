@@ -1,0 +1,344 @@
+[
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T12:06:02.127724",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T12:25:51.703567",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T12:30:10.307378",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T12:36:20.220144",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T12:43:24.481942",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T12:55:22.259045",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T13:02:05.690590",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-27T07:33:19.504387",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-27T07:33:59.590922",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T13:04:53.742029",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2025-12-27T13:04:59.174857",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-27T13:05:00.284542",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T13:05:01.707821",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-27T07:35:36.902492",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "details": {
+      "role": "farmer"
+    },
+    "page": "/login/farmer",
+    "timestamp": "2025-12-27T13:05:36.943235",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2025-12-27T13:05:36.982828",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-27T13:05:38.955450",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T13:05:40.215472",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-27T07:47:03.699435",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-27T07:53:06.652941",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T13:23:20.905810",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-27T07:55:54.055720",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T13:26:14.773265",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2025-12-27T13:26:30.810791",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-27T13:26:31.699898",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2025-12-27T13:26:33.015394",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-27T13:26:39.624066",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T13:26:42.673409",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-market",
+    "timestamp": "2025-12-27T13:26:46.348555",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2025-12-27T13:27:11.329015",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2025-12-27T13:28:58.101026",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-27T13:28:59.816782",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T13:29:00.723413",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T13:33:41.542725",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T13:40:20.942395",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T13:55:12.332962",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T15:01:59.903436",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T15:04:08.977713",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T15:09:07.671543",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T15:11:53.919312",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T15:30:38.092780",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-27T10:01:33.178394",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2025-12-27T15:31:33.243664",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T15:31:34.855914",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-27T10:02:39.298857",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-27T10:08:46.125311",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-27T10:09:20.796362",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-27T10:13:06.373402",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-27T10:13:49.572814",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2025-12-27T15:43:49.617655",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-27T15:44:06.990649",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-fields",
+    "timestamp": "2025-12-27T15:44:10.118685",
+    "ip_address": "127.0.0.1"
+  }
+]

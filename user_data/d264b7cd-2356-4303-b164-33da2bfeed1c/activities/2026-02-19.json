@@ -1,0 +1,39 @@
+[
+  {
+    "action": "login",
+    "details": {
+      "role": "farmer"
+    },
+    "page": "/login/farmer",
+    "timestamp": "2026-02-19T13:25:28.966923",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-19T07:55:37.678774+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "details": {
+      "role": "farmer"
+    },
+    "page": "/login/farmer",
+    "timestamp": "2026-02-19T13:25:37.765438",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2026-02-19T13:25:37.848212",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2026-02-19T15:12:27.519202",
+    "ip_address": "127.0.0.1"
+  }
+]

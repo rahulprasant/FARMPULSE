@@ -1,0 +1,17 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-01-03T12:24:56.821089+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-03T12:43:49.267213+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-03T12:44:14.487096+00:00",
+    "role": "farmer"
+  }
+]

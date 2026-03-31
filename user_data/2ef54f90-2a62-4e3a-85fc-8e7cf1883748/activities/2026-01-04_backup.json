@@ -1,0 +1,41 @@
+[
+  {
+    "action": "login",
+    "details": {
+      "role": "distributor"
+    },
+    "page": "/login/distributor",
+    "timestamp": "2026-01-04T17:18:33.130089",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-01-04T17:18:33.275745",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-inventory",
+    "timestamp": "2026-01-04T17:18:35.920101",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-01-04T17:18:36.685226",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-01-04T17:18:40.956030",
+    "ip_address": "127.0.0.1"
+  }
+]": "127.0.0.1"
+  }
+]

@@ -1,0 +1,281 @@
+[
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-18T15:03:22.807979",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-market",
+    "timestamp": "2025-12-18T15:03:23.376309",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-18T09:42:13.380841",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-18T09:42:27.201040",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "details": {
+      "role": "farmer"
+    },
+    "page": "/login/farmer",
+    "timestamp": "2025-12-18T15:12:27.254591",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2025-12-18T15:12:27.283223",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "view_ai_recommendations",
+    "details": {
+      "count": 3,
+      "season": "winter"
+    },
+    "timestamp": "2025-12-18T15:12:29.315429"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-18T15:12:31.700066",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-market",
+    "timestamp": "2025-12-18T15:12:34.046352",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2025-12-18T15:12:34.785620",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "view_analytics",
+    "details": {},
+    "page": "/dashboard/farmer/ai-insights",
+    "timestamp": "2025-12-18T15:12:38.847141",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-ai-insights",
+    "timestamp": "2025-12-18T15:12:38.879991",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-profile",
+    "timestamp": "2025-12-18T15:12:39.972386",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-18T09:43:16.559868",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "details": {
+      "role": "farmer"
+    },
+    "page": "/login/farmer",
+    "timestamp": "2025-12-18T15:13:16.625516",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2025-12-18T15:13:16.650425",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-18T15:13:19.467396",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-market",
+    "timestamp": "2025-12-18T15:13:20.561882",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2025-12-18T15:13:21.833546",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2025-12-18T15:13:23.879167",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-profile",
+    "timestamp": "2025-12-18T15:13:23.903545",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-18T15:13:24.898341",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2025-12-18T15:13:25.649929",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-18T15:14:22.137217",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-market",
+    "timestamp": "2025-12-18T15:14:22.966759",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-18T09:44:47.656613",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "details": {
+      "role": "farmer"
+    },
+    "page": "/login/farmer",
+    "timestamp": "2025-12-18T15:14:48.021891",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2025-12-18T15:14:48.038061",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-18T15:14:52.853238",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-market",
+    "timestamp": "2025-12-18T15:14:54.413849",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "view_analytics",
+    "details": {},
+    "page": "/dashboard/farmer/ai-insights",
+    "timestamp": "2025-12-18T15:14:56.315456",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-ai-insights",
+    "timestamp": "2025-12-18T15:14:56.632866",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2025-12-18T15:14:58.107722",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-market",
+    "timestamp": "2025-12-18T15:14:58.422629",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-18T09:51:20.156575",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "details": {
+      "role": "farmer"
+    },
+    "page": "/login/farmer",
+    "timestamp": "2025-12-18T15:21:20.239532",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-18T15:21:22.137625",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-market",
+    "timestamp": "2025-12-18T15:21:22.869252",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-18T09:53:10.002942",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2025-12-18T15:23:10.111531",
+    "ip_address": "127.0.0.1"
+  }
+]s": "127.0.0.1"
+  }
+]

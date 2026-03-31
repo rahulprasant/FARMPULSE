@@ -1,0 +1,37 @@
+[
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-20T20:22:52.771100",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-market",
+    "timestamp": "2025-12-20T20:22:54.387700",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2025-12-20T20:22:55.394027",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2025-12-20T14:55:08.578345",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2025-12-20T20:25:08.688108",
+    "ip_address": "127.0.0.1"
+  }
+]s": "127.0.0.1"
+  }
+]

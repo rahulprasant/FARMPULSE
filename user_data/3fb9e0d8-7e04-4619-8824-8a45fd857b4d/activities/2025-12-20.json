@@ -1,0 +1,23 @@
+[
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2025-12-20T20:25:20.956102",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-market",
+    "timestamp": "2025-12-20T20:25:22.366350",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-weather",
+    "timestamp": "2025-12-20T20:25:23.458594",
+    "ip_address": "127.0.0.1"
+  }
+]

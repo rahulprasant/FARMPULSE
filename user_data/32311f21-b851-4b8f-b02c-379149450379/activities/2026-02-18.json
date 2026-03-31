@@ -1,0 +1,33 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T15:41:52.126517+00:00",
+    "role": "delivery_partner"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-02-18T21:18:53.115054",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-02-18T21:18:56.219604",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-02-18T21:19:01.945134",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T16:57:36.507802+00:00",
+    "role": "delivery_partner"
+  }
+]

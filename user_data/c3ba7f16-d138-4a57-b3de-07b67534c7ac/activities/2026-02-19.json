@@ -1,0 +1,12 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-02-19T02:14:08.339067+00:00",
+    "role": "delivery_partner"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-19T06:21:10.597834+00:00",
+    "role": "delivery_partner"
+  }
+]

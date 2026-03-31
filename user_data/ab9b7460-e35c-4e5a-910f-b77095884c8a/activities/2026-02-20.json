@@ -1,0 +1,21 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-02-20T17:03:02.637238+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2026-02-20T22:33:02.681100",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-20T22:33:02.714062",
+    "ip_address": "127.0.0.1"
+  }
+]

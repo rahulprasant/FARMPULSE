@@ -1,0 +1,13 @@
+{
+  "name": "Test Distributor E2E",
+  "email": "distributor-e2e@test.com",
+  "phone": "+919876543210",
+  "location": "Tamil Nadu",
+  "role": "distributor",
+  "companyName": null,
+  "gstin": null,
+  "farmSize": null,
+  "farmType": null,
+  "deliveryAddress": null,
+  "createdAt": "2026-01-03T05:34:11.594689+00:00"
+}

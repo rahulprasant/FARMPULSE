@@ -7,16 +7,19 @@ import {
   type InsertInventory,
   type Crop,
   type InsertCrop,
+  type FieldLocation,
+  type InsertFieldLocation,
   type Order,
   type InsertOrder,
   users,
   products,
   inventory,
   crops,
+  fieldLocations,
   orders,
   priceHistory,
-} from "@shared/schema";
-import { db } from "./db";
+} from "../shared/schema.ts";
+import { db } from "./db.ts";
 import { eq, desc, and, sql } from "drizzle-orm";
 
 export interface IStorage {
@@ -24,6 +27,7 @@ export interface IStorage {
   getUser(id: string): Promise<User | undefined>;
   getUserByEmail(email: string): Promise<User | undefined>;
   createUser(user: InsertUser): Promise<User>;
+  updateUser(id: string, updates: Partial<InsertUser>): Promise<User | undefined>;
   
   // Product operations
   getAllProducts(): Promise<Product[]>;
@@ -40,6 +44,13 @@ export interface IStorage {
   getFarmerCrops(farmerId: string): Promise<Crop[]>;
   createCrop(crop: InsertCrop): Promise<Crop>;
   updateCrop(id: number, updates: Partial<InsertCrop>): Promise<Crop | undefined>;
+  deleteCrop(id: number): Promise<boolean>;
+  
+  // Field location operations (Farmer)
+  getFarmerFieldLocations(farmerId: string): Promise<FieldLocation[]>;
+  createFieldLocation(field: InsertFieldLocation): Promise<FieldLocation>;
+  updateFieldLocation(id: number, updates: Partial<InsertFieldLocation>): Promise<FieldLocation | undefined>;
+  deleteFieldLocation(id: number): Promise<boolean>;
   
   // Order operations
   getCustomerOrders(customerId: string): Promise<(Order & { product: Product })[]>;
@@ -69,6 +80,15 @@ export class DatabaseStorage implements IStorage {
       .values(insertUser)
       .returning();
     return user;
+  }
+
+  async updateUser(id: string, updates: Partial<InsertUser>): Promise<User | undefined> {
+    const [user] = await db
+      .update(users)
+      .set(updates)
+      .where(eq(users.id, id))
+      .returning();
+    return user || undefined;
   }
 
   // Product operations
@@ -153,6 +173,48 @@ export class DatabaseStorage implements IStorage {
       .where(eq(crops.id, id))
       .returning();
     return updated || undefined;
+  }
+
+  async deleteCrop(id: number): Promise<boolean> {
+    const [deleted] = await db
+      .delete(crops)
+      .where(eq(crops.id, id))
+      .returning();
+    return !!deleted;
+  }
+
+  // Field location operations
+  async getFarmerFieldLocations(farmerId: string): Promise<FieldLocation[]> {
+    return await db
+      .select()
+      .from(fieldLocations)
+      .where(eq(fieldLocations.farmerId, farmerId))
+      .orderBy(desc(fieldLocations.createdAt));
+  }
+
+  async createFieldLocation(field: InsertFieldLocation): Promise<FieldLocation> {
+    const [newField] = await db
+      .insert(fieldLocations)
+      .values(field)
+      .returning();
+    return newField;
+  }
+
+  async updateFieldLocation(id: number, updates: Partial<InsertFieldLocation>): Promise<FieldLocation | undefined> {
+    const [updated] = await db
+      .update(fieldLocations)
+      .set({ ...updates, updatedAt: new Date() })
+      .where(eq(fieldLocations.id, id))
+      .returning();
+    return updated || undefined;
+  }
+
+  async deleteFieldLocation(id: number): Promise<boolean> {
+    const [deleted] = await db
+      .delete(fieldLocations)
+      .where(eq(fieldLocations.id, id))
+      .returning();
+    return !!deleted;
   }
 
   // Order operations

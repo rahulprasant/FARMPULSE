@@ -1,0 +1,54 @@
+{
+  "summary": "Good progress! With 18 activities, you're actively engaging with the platform. Keep going to unlock more personalized recommendations.",
+  "recommendations": [
+    {
+      "type": "action",
+      "title": "Update Inventory Regularly",
+      "description": "Keep your inventory updated for accurate order fulfillment.",
+      "priority": "high"
+    },
+    {
+      "type": "opportunity",
+      "title": "Monitor Orders",
+      "description": "Regular order monitoring improves delivery times and customer satisfaction.",
+      "priority": "medium"
+    },
+    {
+      "type": "tip",
+      "title": "Connect with Farmers",
+      "description": "Build relationships with local farmers for better supply chain management.",
+      "priority": "high"
+    }
+  ],
+  "insights": [
+    {
+      "icon": "activity",
+      "text": "Total activities: 18 in the last 30 days"
+    }
+  ],
+  "patterns": {
+    "most_common_actions": {
+      "page_view": 15,
+      "view_analytics": 2,
+      "login": 1
+    },
+    "most_visited_pages": {
+      "distributor-dashboard-marketplace": 5,
+      "distributor-dashboard": 4,
+      "distributor-dashboard-analytics": 3,
+      "/dashboard/distributor/ai-insights": 2,
+      "distributor-dashboard-ai-insights": 2
+    },
+    "peak_activity_hours": [
+      {
+        "hour": 14,
+        "count": 18
+      }
+    ],
+    "total_activities": 18,
+    "unique_action_types": 3
+  },
+  "engagement_score": 66,
+  "activity_trend": "increasing",
+  "generated_at": "2026-01-06T14:51:40.137561"
+}

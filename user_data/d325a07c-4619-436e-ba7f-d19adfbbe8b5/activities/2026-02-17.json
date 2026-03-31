@@ -1,0 +1,292 @@
+[
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-02-17T22:24:44.223574",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-02-17T22:24:55.222201",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-02-17T22:25:22.231887",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-02-17T22:37:09.192354",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-02-17T22:37:09.224949",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-02-17T22:37:09.754248",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-02-17T22:37:09.784110",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-02-17T22:52:20.591522",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-02-17T23:03:08.560051",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-02-17T23:03:09.079112",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-02-17T23:04:19.330445",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-02-17T23:04:53.781939",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-17T17:35:19.515620+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-02-17T23:05:19.615570",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-17T17:38:13.051677+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "login",
+    "details": {
+      "role": "consumer"
+    },
+    "page": "/login/consumer",
+    "timestamp": "2026-02-17T23:08:13.100216",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-17T23:08:13.444839",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-02-17T23:08:13.476150",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-02-17T23:08:15.458074",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-17T23:08:28.272647",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-profile",
+    "timestamp": "2026-02-17T23:08:28.587816",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-17T23:08:42.801515",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-inventory",
+    "timestamp": "2026-02-17T23:08:43.395255",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-my-orders",
+    "timestamp": "2026-02-17T23:08:45.512805",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-17T23:08:47.171101",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-profile",
+    "timestamp": "2026-02-17T23:08:47.488590",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-02-17T23:14:33.183816",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-17T17:44:46.295060+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-17T17:46:17.491640+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "login",
+    "details": {
+      "role": "consumer"
+    },
+    "page": "/login/consumer",
+    "timestamp": "2026-02-17T23:16:17.536942",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-02-17T23:16:17.871884",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-02-17T23:16:22.949005",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-17T23:17:04.095930",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-02-17T23:25:44.675894",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-add-products",
+    "timestamp": "2026-02-17T23:26:19.453424",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-17T23:26:20.150597",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-inventory",
+    "timestamp": "2026-02-17T23:26:22.587002",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-17T23:26:23.700647",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-02-17T23:26:27.310673",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-17T17:57:15.603454+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "login",
+    "details": {
+      "role": "consumer"
+    },
+    "page": "/login/consumer",
+    "timestamp": "2026-02-17T23:27:15.954095",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-02-17T23:27:17.955526",
+    "ip_address": "127.0.0.1"
+  }
+]

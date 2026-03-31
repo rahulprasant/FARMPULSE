@@ -1,0 +1,28 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-03-30T15:57:55.217996+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2026-03-30T21:27:55.300548",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-profile",
+    "timestamp": "2026-03-30T21:38:07.824052",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-place",
+    "timestamp": "2026-03-30T21:38:09.299505",
+    "ip_address": "127.0.0.1"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "Test Delivery",
+  "email": "testdelivery@test.com",
+  "phone": "9876543210",
+  "location": "Chennai",
+  "role": "delivery_partner",
+  "companyName": null,
+  "gstin": null,
+  "farmSize": null,
+  "farmType": null,
+  "deliveryAddress": null,
+  "createdAt": "2026-02-18T16:34:23.926061+00:00"
+}

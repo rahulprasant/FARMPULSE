@@ -1,0 +1,11 @@
+{
+  "crops": [],
+  "harvests": [],
+  "equipment": [],
+  "farmDetails": {
+    "farmSize": null,
+    "farmType": null,
+    "location": null
+  },
+  "createdAt": "2026-01-03T12:24:12.493087+00:00"
+}

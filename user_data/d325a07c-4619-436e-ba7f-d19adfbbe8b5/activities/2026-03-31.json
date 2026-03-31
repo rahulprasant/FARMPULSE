@@ -1,0 +1,110 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-03-31T05:15:14.981448+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-03-31T10:45:15.139076",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-03-31T10:45:15.280776",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-crops",
+    "timestamp": "2026-03-31T10:48:54.195905",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-03-31T10:49:03.808886",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-03-31T05:19:11.221472+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-03-31T10:49:11.371713",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-03-31T10:59:00.471999+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-03-31T16:29:00.608564",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-03-31T16:29:01.070483",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-03-31T16:29:06.990140",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-trends",
+    "timestamp": "2026-03-31T16:29:12.091463",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-03-31T16:29:13.699305",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "view_analytics",
+    "details": {},
+    "page": "/dashboard/consumer/ai-insights",
+    "timestamp": "2026-03-31T16:29:20.685211",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-ai-insights",
+    "timestamp": "2026-03-31T16:29:20.717009",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-03-31T16:29:32.928333",
+    "ip_address": "127.0.0.1"
+  }
+]"127.0.0.1"
+  }
+]

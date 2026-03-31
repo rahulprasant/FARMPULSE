@@ -1,0 +1,16 @@
+[
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2025-12-22T16:30:24.882713",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-profile",
+    "timestamp": "2025-12-22T16:30:27.299907",
+    "ip_address": "127.0.0.1"
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-01-08T03:52:58.548277+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-01-08T09:22:58.670130",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-08T09:23:04.179876",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-08T09:23:33.822582",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-01-08T09:23:38.807907",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-08T09:23:40.830943",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-08T09:57:21.744080",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-08T09:57:23.295399",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-01-08T09:57:27.052115",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-08T09:57:28.370598",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-08T09:57:49.355888",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-01-08T09:57:56.065750",
+    "ip_address": "127.0.0.1"
+  }
+]

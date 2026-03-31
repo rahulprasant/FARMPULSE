@@ -1,0 +1,55 @@
+[
+  {
+    "action": "login",
+    "details": {
+      "role": "consumer"
+    },
+    "page": "/login/consumer",
+    "timestamp": "2026-01-06T14:52:57.898630",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-01-06T14:52:58.286646",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-trends",
+    "timestamp": "2026-01-06T14:53:00.799807",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-01-06T14:53:03.057251",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "view_analytics",
+    "details": {},
+    "page": "/dashboard/consumer/ai-insights",
+    "timestamp": "2026-01-06T14:53:03.938549",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-ai-insights",
+    "timestamp": "2026-01-06T14:53:04.262390",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-01-06T14:53:05.164951",
+    "ip_address": "127.0.0.1"
+  }
+]"127.0.0.1"
+  }
+]

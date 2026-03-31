@@ -1,0 +1,105 @@
+[
+  {
+    "action": "view_analytics",
+    "details": {},
+    "page": "/dashboard/consumer/ai-insights",
+    "timestamp": "2026-01-07T12:22:28.516086",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-ai-insights",
+    "timestamp": "2026-01-07T12:22:28.831899",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-orders",
+    "timestamp": "2026-01-07T12:22:29.670463",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-trends",
+    "timestamp": "2026-01-07T12:22:30.561036",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-07T12:22:35.385870",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-01-07T12:22:36.323718",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-07T12:22:37.839572",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-07T12:29:22.887390",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-07T12:32:09.193496",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-07T08:40:40.763941+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-01-07T14:10:41.191247",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-07T14:11:29.511997",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-01-07T14:11:47.622649",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-07T14:11:52.595565",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-shop",
+    "timestamp": "2026-01-07T14:37:43.068132",
+    "ip_address": "127.0.0.1"
+  }
+]

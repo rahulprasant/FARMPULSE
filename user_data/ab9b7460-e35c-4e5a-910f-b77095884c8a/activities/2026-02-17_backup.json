@@ -1,0 +1,88 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-02-17T13:37:22.334828+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "login",
+    "details": {
+      "role": "distributor"
+    },
+    "page": "/login/distributor",
+    "timestamp": "2026-02-17T19:07:22.395047",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2026-02-17T19:07:22.470462",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-add-products",
+    "timestamp": "2026-02-17T19:08:22.974705",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-orders",
+    "timestamp": "2026-02-17T19:08:31.044217",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-inventory",
+    "timestamp": "2026-02-17T19:08:43.645364",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-farmers-marketplace",
+    "timestamp": "2026-02-17T19:09:00.923220",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-my-orders",
+    "timestamp": "2026-02-17T19:09:16.597621",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-analytics",
+    "timestamp": "2026-02-17T19:09:52.824329",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "view_analytics",
+    "details": {},
+    "page": "/dashboard/distributor/ai-insights",
+    "timestamp": "2026-02-17T19:10:14.060876",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard-ai-insights",
+    "timestamp": "2026-02-17T19:10:14.101535",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-17T19:10:42.804792",
+    "ip_address": "127.0.0.1"
+  }
+]": "127.0.0.1"
+  }
+]

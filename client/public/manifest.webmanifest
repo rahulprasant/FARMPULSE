@@ -1,0 +1,19 @@
+{
+  "name": "FarmPulse",
+  "short_name": "FarmPulse",
+  "description": "Smart farming decisions with offline-ready, verified data dashboards.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f766e",
+  "lang": "en-US",
+  "categories": ["business", "utilities"],
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

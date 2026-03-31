@@ -1,0 +1,12 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-01-05T10:04:52.946167+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-05T10:13:40.432405+00:00",
+    "role": "consumer"
+  }
+]

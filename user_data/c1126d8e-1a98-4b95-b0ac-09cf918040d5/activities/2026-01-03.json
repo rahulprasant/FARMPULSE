@@ -1,0 +1,23 @@
+[
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-profile",
+    "timestamp": "2026-01-03T11:53:56.501853",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard",
+    "timestamp": "2026-01-03T11:53:59.456387",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "consumer-dashboard-trends",
+    "timestamp": "2026-01-03T11:54:08.556371",
+    "ip_address": "127.0.0.1"
+  }
+]

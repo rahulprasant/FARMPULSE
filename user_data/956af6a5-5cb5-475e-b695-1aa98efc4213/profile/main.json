@@ -1,0 +1,13 @@
+{
+  "name": "TestDel",
+  "email": "testdel99@test.com",
+  "phone": null,
+  "location": null,
+  "role": "delivery_partner",
+  "companyName": null,
+  "gstin": null,
+  "farmSize": null,
+  "farmType": null,
+  "deliveryAddress": null,
+  "createdAt": "2026-02-18T16:34:45.359890+00:00"
+}

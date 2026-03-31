@@ -5,6 +5,7 @@ import viteConfig from "../vite.config";
 import fs from "fs";
 import path from "path";
 import { nanoid } from "nanoid";
+import express from "express";
 
 const viteLogger = createLogger();
 
@@ -31,8 +32,21 @@ export async function setupVite(server: Server, app: Express) {
 
   app.use(vite.middlewares);
 
+  // Serve static files from public directory
+  const publicPath = path.resolve(import.meta.dirname, "..", "client", "public");
+  app.use(express.static(publicPath));
+
+  // Only serve HTML for non-asset requests
   app.use("*", async (req, res, next) => {
     const url = req.originalUrl;
+
+    // Skip if this is an API request or a static asset request
+    if (url.startsWith('/api') || 
+        url.startsWith('/@') || 
+        url.startsWith('/node_modules') ||
+        url.match(/\.(js|css|png|jpg|jpeg|gif|svg|ico|woff|woff2|ttf|eot|json|map)$/)) {
+      return next();
+    }
 
     try {
       const clientTemplate = path.resolve(

@@ -1,0 +1,14 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-02-20T17:02:48.135576+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2026-02-20T22:32:48.188870",
+    "ip_address": "127.0.0.1"
+  }
+]

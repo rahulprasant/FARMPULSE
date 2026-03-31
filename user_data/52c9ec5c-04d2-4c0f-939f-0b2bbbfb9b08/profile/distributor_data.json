@@ -1,0 +1,11 @@
+{
+  "inventory": [],
+  "suppliers": [],
+  "deliveryRoutes": [],
+  "businessDetails": {
+    "companyName": null,
+    "gstin": null,
+    "serviceArea": "Tamil Nadu"
+  },
+  "createdAt": "2026-01-03T05:34:11.597147+00:00"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-01-03T05:43:59.975766+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-03T05:56:26.795194+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "name",
+        "deliveryAddress"
+      ]
+    },
+    "timestamp": "2026-01-03T11:26:32.932828"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-03T05:59:20.963283+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "name",
+        "deliveryAddress"
+      ]
+    },
+    "timestamp": "2026-01-03T11:29:27.083178"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-03T06:02:00.511661+00:00",
+    "role": "consumer"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "name",
+        "deliveryAddress"
+      ]
+    },
+    "timestamp": "2026-01-03T11:32:06.638417"
+  }
+]

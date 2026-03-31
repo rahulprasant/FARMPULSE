@@ -1,0 +1,11 @@
+{
+  "crops": [],
+  "harvests": [],
+  "equipment": [],
+  "farmDetails": {
+    "farmSize": "5",
+    "farmType": "Organic",
+    "location": "mettur"
+  },
+  "createdAt": "2026-02-17T13:49:47.019713+00:00"
+}

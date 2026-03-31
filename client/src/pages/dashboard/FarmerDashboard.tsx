@@ -1,114 +1,201 @@
+import { useEffect, lazy, Suspense, type ReactNode } from "react";
+import { useRoute, useLocation } from "wouter";
 import { DashboardLayout } from "@/components/layout/DashboardLayout";
-import { StatCard } from "@/components/dashboard/StatCard";
-import { WeatherWidget } from "@/components/dashboard/WeatherWidget";
-import { PriceChart } from "@/components/dashboard/PriceChart";
-import { CropRecommendation } from "@/components/dashboard/CropRecommendation";
-import { Sprout, DollarSign, CloudRain, TrendingUp } from "lucide-react";
-import { MARKET_PRICES } from "@/lib/mockData";
-import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
+import { FarmerOverview } from "@/components/dashboard/FarmerOverview";
+import UserProfile from "@/components/dashboard/UserProfile";
+import { Loader2 } from "lucide-react";
+import { activityTracker } from "@/lib/activityTracker";
+import { useAuth } from "@/lib/AuthContext";
+
+const FarmerCrops = lazy(() =>
+  import("@/components/dashboard/FarmerCrops").then((mod) => ({ default: mod.FarmerCrops })),
+);
+const FarmerMarketPrices = lazy(() =>
+  import("@/components/dashboard/FarmerMarketPrices").then((mod) => ({ default: mod.FarmerMarketPrices })),
+);
+const FarmerWeather = lazy(() =>
+  import("@/components/dashboard/FarmerWeather").then((mod) => ({ default: mod.FarmerWeather })),
+);
+const FarmerAIInsights = lazy(() =>
+  import("@/components/dashboard/FarmerAIInsights").then((mod) => ({ default: mod.FarmerAIInsights })),
+);
+const FarmerSellProducts = lazy(() =>
+  import("@/components/dashboard/FarmerSellProducts")
+);
+const FarmerOrders = lazy(() =>
+  import("@/pages/farmer/FarmerOrders")
+);
+const FarmerConsumerOrders = lazy(() =>
+  import("@/pages/farmer/FarmerConsumerOrders")
+);
+const FarmerPayments = lazy(() =>
+  import("@/pages/farmer/FarmerPayments")
+);
+const MyPlace = lazy(() =>
+  import("@/components/dashboard/MyPlace").then((mod) => ({ default: mod.MyPlace })),
+);
+
+const ModuleFallback = () => (
+  <div className="flex items-center justify-center min-h-[240px]">
+    <Loader2 className="h-10 w-10 animate-spin text-primary" />
+    <span className="ml-2 text-muted-foreground">Loading module...</span>
+  </div>
+);
+
+const ModuleSuspense = ({ children }: { children: ReactNode }) => (
+  <Suspense fallback={<ModuleFallback />}>{children}</Suspense>
+);
 
 export default function FarmerDashboard() {
-  return (
-    <DashboardLayout role="farmer">
-      <div className="mb-8">
-        <h1 className="text-3xl font-bold tracking-tight mb-2">Good Morning, Farmer John 🌾</h1>
-        <p className="text-muted-foreground">Here's what's happening on your farm today.</p>
-      </div>
+  const [location] = useLocation();
+  const [, setLocation] = useLocation();
+  
+  // Extract subpage from URL path
+  const subpage = location.split('/').filter(Boolean)[2]; // /dashboard/farmer/crops -> crops
+  
+  const { user, isLoading: authLoading } = useAuth();
 
-      {/* Stats Row */}
-      <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4 mb-8">
-        <StatCard 
-          title="Total Yield Forecast" 
-          value="24.5 Tons" 
-          trend="+12% from last season" 
-          trendUp={true}
-          icon={Sprout}
-          color="primary"
-        />
-        <StatCard 
-          title="Expected Revenue" 
-          value="₹4,25,000" 
-          trend="+8% market avg" 
-          trendUp={true}
-          icon={DollarSign}
-          color="secondary"
-        />
-        <StatCard 
-          title="Soil Moisture" 
-          value="62%" 
-          description="Optimal level"
-          icon={CloudRain}
-        />
-        <StatCard 
-          title="Market Demand" 
-          value="High" 
-          description="Wheat & Rice"
-          icon={TrendingUp}
-          color="accent"
-        />
-      </div>
+  console.log('[FarmerDashboard] location:', location, 'subpage:', subpage, 'user:', user?.name);
 
-      {/* Main Grid */}
-      <div className="grid gap-8 md:grid-cols-3">
-        {/* Left Column - Weather & Recommendations */}
-        <div className="space-y-8">
-          <WeatherWidget />
-          <CropRecommendation />
-        </div>
+  // Track page views
+  useEffect(() => {
+    activityTracker.setAuthenticated(true);
+    activityTracker.pageView(`farmer-dashboard${subpage ? `-${subpage}` : ''}`);
+  }, [subpage]);
 
-        {/* Middle/Right Column - Charts & Market Data */}
-        <div className="md:col-span-2 space-y-8">
-          <PriceChart />
-          
-          <div className="grid md:grid-cols-2 gap-8">
-            <Card>
-              <CardHeader>
-                <CardTitle>Live Mandi Prices</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="space-y-4">
-                  {MARKET_PRICES.map((item, i) => (
-                    <div key={i} className="flex items-center justify-between p-3 bg-muted/30 rounded-lg hover:bg-muted/50 transition-colors">
-                      <div className="font-medium">{item.name}</div>
-                      <div className="text-right">
-                        <div className="font-bold">₹{item.price}/q</div>
-                        <div className={item.trend > 0 ? "text-green-600 text-xs" : "text-red-500 text-xs"}>
-                          {item.trend > 0 ? "+" : ""}{item.trend}%
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
+  // Hard-redirect any legacy My Fields URL to the main dashboard
+  useEffect(() => {
+    if (subpage === "fields") {
+      setLocation("/dashboard/farmer");
+    }
+  }, [subpage, setLocation]);
 
-            <Card>
-              <CardHeader>
-                <CardTitle>Upcoming Tasks</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="space-y-4">
-                  {[
-                    { task: "Apply Fertilizer (N-P-K)", date: "Today, 4:00 PM", status: "Pending" },
-                    { task: "Soil Health Check", date: "Tomorrow, 10:00 AM", status: "Scheduled" },
-                    { task: "Harvest Wheat Field B", date: "Dec 15", status: "Upcoming" },
-                  ].map((task, i) => (
-                    <div key={i} className="flex items-center gap-3 p-3 border rounded-lg">
-                      <div className="h-2 w-2 rounded-full bg-yellow-500" />
-                      <div>
-                        <div className="font-medium text-sm">{task.task}</div>
-                        <div className="text-xs text-muted-foreground">{task.date}</div>
-                      </div>
-                    </div>
-                  ))}
-                  <Button variant="outline" className="w-full mt-2">View Calendar</Button>
-                </div>
-              </CardContent>
-            </Card>
+  // Show loading while checking authentication
+  if (authLoading) {
+    return (
+      <DashboardLayout role="farmer">
+        <div className="flex items-center justify-center min-h-screen">
+          <div className="text-center">
+            <Loader2 className="h-12 w-12 animate-spin mx-auto mb-4 text-primary" />
+            <p className="text-muted-foreground">Loading your dashboard...</p>
           </div>
         </div>
-      </div>
+      </DashboardLayout>
+    );
+  }
+
+  // Render Crops page
+  if (subpage === "crops") {
+    return (
+      <DashboardLayout role="farmer">
+        <ModuleSuspense>
+          <FarmerCrops />
+        </ModuleSuspense>
+      </DashboardLayout>
+    );
+  }
+
+  // Render Selling page
+  if (subpage === "sell") {
+    return (
+      <DashboardLayout role="farmer">
+        <ModuleSuspense>
+          <FarmerSellProducts />
+        </ModuleSuspense>
+      </DashboardLayout>
+    );
+  }
+
+  // Render Orders page (from distributors buying farmer listings)
+  if (subpage === "orders") {
+    return (
+      <DashboardLayout role="farmer">
+        <ModuleSuspense>
+          <FarmerOrders />
+        </ModuleSuspense>
+      </DashboardLayout>
+    );
+  }
+
+  // Render Consumer Orders page (direct orders from consumers)
+  if (subpage === "consumer-orders") {
+    return (
+      <DashboardLayout role="farmer">
+        <ModuleSuspense>
+          <FarmerConsumerOrders />
+        </ModuleSuspense>
+      </DashboardLayout>
+    );
+  }
+
+  // Render Payments page
+  if (subpage === "payments") {
+    return (
+      <DashboardLayout role="farmer">
+        <ModuleSuspense>
+          <FarmerPayments />
+        </ModuleSuspense>
+      </DashboardLayout>
+    );
+  }
+
+  // Render Market Prices page
+  if (subpage === "market") {
+    return (
+      <DashboardLayout role="farmer">
+        <ModuleSuspense>
+          <FarmerMarketPrices />
+        </ModuleSuspense>
+      </DashboardLayout>
+    );
+  }
+
+  // Render Weather page
+  if (subpage === "weather") {
+    return (
+      <DashboardLayout role="farmer">
+        <ModuleSuspense>
+          <FarmerWeather />
+        </ModuleSuspense>
+      </DashboardLayout>
+    );
+  }
+
+  // Render AI Insights page
+  if (subpage === "ai-insights") {
+    return (
+      <DashboardLayout role="farmer">
+        <ModuleSuspense>
+          <FarmerAIInsights />
+        </ModuleSuspense>
+      </DashboardLayout>
+    );
+  }
+
+  // Render Profile page
+  if (subpage === "profile") {
+    return (
+      <DashboardLayout role="farmer">
+        <UserProfile />
+      </DashboardLayout>
+    );
+  }
+
+  // Render My Place page
+  if (subpage === "place") {
+    return (
+      <DashboardLayout role="farmer">
+        <ModuleSuspense>
+          <MyPlace />
+        </ModuleSuspense>
+      </DashboardLayout>
+    );
+  }
+
+  // Default: Render Overview page
+  return (
+    <DashboardLayout role="farmer">
+      <FarmerOverview />
     </DashboardLayout>
   );
 }

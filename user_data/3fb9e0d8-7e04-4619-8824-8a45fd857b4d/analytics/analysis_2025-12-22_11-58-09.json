@@ -1,0 +1,67 @@
+{
+  "summary": "Power user! With 84 activities and an engagement score of 100/100, you're a FARMPULSE champion. Check out your detailed analytics below.",
+  "recommendations": [
+    {
+      "type": "tip",
+      "title": "Check Weather Regularly",
+      "description": "Regular weather monitoring can help optimize irrigation and protect crops.",
+      "priority": "high"
+    },
+    {
+      "type": "opportunity",
+      "title": "Monitor Market Prices",
+      "description": "Track price trends to time your sales for maximum profit.",
+      "priority": "medium"
+    },
+    {
+      "type": "action",
+      "title": "Add Your Crops",
+      "description": "Register your crops to get personalized recommendations and connect with buyers.",
+      "priority": "high"
+    }
+  ],
+  "insights": [
+    {
+      "icon": "activity",
+      "text": "Your most frequent action: Page View (61 times)"
+    },
+    {
+      "icon": "trending-up",
+      "text": "You have logged 84 activities in the last 30 days"
+    }
+  ],
+  "patterns": {
+    "most_common_actions": {
+      "page_view": 61,
+      "login": 16,
+      "view_analytics": 4,
+      "view_ai_recommendations": 3
+    },
+    "most_visited_pages": {
+      "farmer-dashboard": 22,
+      "farmer-dashboard-crops": 13,
+      "unknown": 11,
+      "farmer-dashboard-market": 10,
+      "farmer-dashboard-weather": 10
+    },
+    "peak_activity_hours": [
+      {
+        "hour": 15,
+        "count": 36
+      },
+      {
+        "hour": 16,
+        "count": 18
+      },
+      {
+        "hour": 21,
+        "count": 7
+      }
+    ],
+    "total_activities": 84,
+    "unique_action_types": 4
+  },
+  "engagement_score": 100,
+  "activity_trend": "increasing",
+  "generated_at": "2025-12-22T11:58:09.636973"
+}

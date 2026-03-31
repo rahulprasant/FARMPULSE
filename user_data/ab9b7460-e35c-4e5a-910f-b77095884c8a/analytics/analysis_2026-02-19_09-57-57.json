@@ -1,0 +1,63 @@
+{
+  "summary": "Power user! With 183 activities and an engagement score of 100/100, you're a FARMPULSE champion. Check out your detailed analytics below.",
+  "recommendations": [
+    {
+      "type": "action",
+      "title": "Update Inventory Regularly",
+      "description": "Keep your inventory updated for accurate order fulfillment.",
+      "priority": "high"
+    },
+    {
+      "type": "opportunity",
+      "title": "Monitor Orders",
+      "description": "Regular order monitoring improves delivery times and customer satisfaction.",
+      "priority": "medium"
+    },
+    {
+      "type": "tip",
+      "title": "Connect with Farmers",
+      "description": "Build relationships with local farmers for better supply chain management.",
+      "priority": "high"
+    }
+  ],
+  "insights": [
+    {
+      "icon": "activity",
+      "text": "Total activities: 183 in the last 30 days"
+    }
+  ],
+  "patterns": {
+    "most_common_actions": {
+      "page_view": 135,
+      "login": 29,
+      "update_profile": 14,
+      "view_analytics": 5
+    },
+    "most_visited_pages": {
+      "distributor-dashboard": 35,
+      "unknown": 30,
+      "distributor-dashboard-orders": 20,
+      "distributor-dashboard-farmers-marketplace": 13,
+      "distributor-dashboard-my-orders": 13
+    },
+    "peak_activity_hours": [
+      {
+        "hour": 23,
+        "count": 36
+      },
+      {
+        "hour": 21,
+        "count": 31
+      },
+      {
+        "hour": 10,
+        "count": 28
+      }
+    ],
+    "total_activities": 183,
+    "unique_action_types": 4
+  },
+  "engagement_score": 100,
+  "activity_trend": "increasing",
+  "generated_at": "2026-02-19T09:57:57.931672"
+}

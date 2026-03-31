@@ -1,0 +1,16 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2025-12-18T09:09:41.416843",
+    "role": "distributor"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "distributor-dashboard",
+    "timestamp": "2025-12-18T14:39:41.484002",
+    "ip_address": "127.0.0.1"
+  }
+]ddress": "127.0.0.1"
+  }
+]

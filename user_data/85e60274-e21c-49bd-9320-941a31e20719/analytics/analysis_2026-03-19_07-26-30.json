@@ -1,0 +1,38 @@
+{
+  "summary": "Great engagement! Your 26 activities show you're making the most of FARMPULSE. Your engagement score is 82/100.",
+  "recommendations": [],
+  "insights": [],
+  "patterns": {
+    "most_common_actions": {
+      "page_view": 15,
+      "login": 10,
+      "view_analytics": 1
+    },
+    "most_visited_pages": {
+      "unknown": 10,
+      "distributor-dashboard-inventory": 4,
+      "distributor-dashboard-add-products": 3,
+      "distributor-dashboard-orders": 3,
+      "distributor-dashboard-farmers-marketplace": 2
+    },
+    "peak_activity_hours": [
+      {
+        "hour": 7,
+        "count": 16
+      },
+      {
+        "hour": 16,
+        "count": 7
+      },
+      {
+        "hour": 15,
+        "count": 2
+      }
+    ],
+    "total_activities": 26,
+    "unique_action_types": 3
+  },
+  "engagement_score": 82,
+  "activity_trend": "increasing",
+  "generated_at": "2026-03-19T07:26:30.182250"
+}

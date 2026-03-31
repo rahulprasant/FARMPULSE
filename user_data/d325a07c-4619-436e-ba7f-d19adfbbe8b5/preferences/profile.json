@@ -1,0 +1,18 @@
+{
+  "createdAt": "2026-01-06T09:22:57.825820",
+  "deliveryAddress": "",
+  "deliveryLat": 11.100591132481304,
+  "deliveryLng": 77.0245912852564,
+  "isVerified": true,
+  "lastLogin": "2026-02-18T15:36:50.794493",
+  "name": "rahul",
+  "preferences": {},
+  "profileData": {},
+  "role": "consumer",
+  "stats": {
+    "memberSince": "January 2026",
+    "totalActivities": 250
+  },
+  "updatedAt": "2026-02-19T11:59:13.465462",
+  "avatarUrl": "emoji:\ud83d\uded2"
+}

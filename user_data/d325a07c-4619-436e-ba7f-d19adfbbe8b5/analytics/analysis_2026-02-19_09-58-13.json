@@ -1,0 +1,57 @@
+{
+  "summary": "Power user! With 146 activities and an engagement score of 100/100, you're a FARMPULSE champion. Check out your detailed analytics below.",
+  "recommendations": [
+    {
+      "type": "tip",
+      "title": "Compare Prices",
+      "description": "Use our price comparison tool to find the best deals.",
+      "priority": "low"
+    },
+    {
+      "type": "action",
+      "title": "Save Your Favorites",
+      "description": "Mark products as favorites for quick access and price alerts.",
+      "priority": "medium"
+    }
+  ],
+  "insights": [
+    {
+      "icon": "activity",
+      "text": "Your activity score: 100/100"
+    }
+  ],
+  "patterns": {
+    "most_common_actions": {
+      "page_view": 125,
+      "login": 17,
+      "view_analytics": 2,
+      "update_profile": 2
+    },
+    "most_visited_pages": {
+      "consumer-dashboard-orders": 43,
+      "consumer-dashboard": 32,
+      "consumer-dashboard-shop": 20,
+      "unknown": 14,
+      "profile": 6
+    },
+    "peak_activity_hours": [
+      {
+        "hour": 23,
+        "count": 36
+      },
+      {
+        "hour": 0,
+        "count": 34
+      },
+      {
+        "hour": 7,
+        "count": 15
+      }
+    ],
+    "total_activities": 146,
+    "unique_action_types": 4
+  },
+  "engagement_score": 100,
+  "activity_trend": "increasing",
+  "generated_at": "2026-02-19T09:58:13.365487"
+}

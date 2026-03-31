@@ -1,0 +1,22 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-01-05T09:06:27.474278+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-05T10:05:07.715450+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-05T10:06:08.242292+00:00",
+    "role": "distributor"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-01-05T10:13:32.295341+00:00",
+    "role": "distributor"
+  }
+]

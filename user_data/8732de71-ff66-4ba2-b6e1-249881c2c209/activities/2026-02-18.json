@@ -1,0 +1,432 @@
+[
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T02:21:03.084649+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T02:24:25.435970+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2026-02-18T07:54:25.686504",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T15:55:13.278400+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2026-02-18T21:25:13.574378",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "login",
+    "timestamp": "2026-02-18T16:12:45.232096+00:00",
+    "role": "farmer"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard",
+    "timestamp": "2026-02-18T21:42:45.460132",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T21:45:36.832736",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-profile",
+    "timestamp": "2026-02-18T21:45:37.072982",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "avatarUrl",
+        "createdAt",
+        "email",
+        "farmSize",
+        "farmType",
+        "id",
+        "isVerified",
+        "lastLogin",
+        "location",
+        "locationLat",
+        "locationLng",
+        "name",
+        "phone",
+        "preferences",
+        "profileData",
+        "role",
+        "stats",
+        "updatedAt"
+      ]
+    },
+    "timestamp": "2026-02-18T21:46:25.188684"
+  },
+  {
+    "action": "update_profile",
+    "details": {},
+    "page": "/dashboard/farmer/profile",
+    "timestamp": "2026-02-18T21:46:25.634710",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T22:50:26.970000",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T22:50:56.993825",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-profile",
+    "timestamp": "2026-02-18T22:54:21.450863",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:10:05.982057",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:10:24.965066",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-profile",
+    "timestamp": "2026-02-18T23:13:26.887211",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-profile",
+    "timestamp": "2026-02-18T23:17:47.709166",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "avatarUrl",
+        "createdAt",
+        "email",
+        "farmSize",
+        "farmType",
+        "id",
+        "isVerified",
+        "lastLogin",
+        "location",
+        "locationLat",
+        "locationLng",
+        "name",
+        "phone",
+        "preferences",
+        "profileData",
+        "role",
+        "stats",
+        "updatedAt",
+        "pickupAddress"
+      ]
+    },
+    "timestamp": "2026-02-18T23:19:04.924105"
+  },
+  {
+    "action": "update_profile",
+    "details": {},
+    "page": "/dashboard/farmer/profile",
+    "timestamp": "2026-02-18T23:19:05.173644",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-profile",
+    "timestamp": "2026-02-18T23:23:43.236211",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:26:34.009448",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "avatarUrl",
+        "createdAt",
+        "email",
+        "farmSize",
+        "farmType",
+        "id",
+        "isVerified",
+        "lastLogin",
+        "location",
+        "locationLat",
+        "locationLng",
+        "name",
+        "phone",
+        "preferences",
+        "profileData",
+        "role",
+        "stats",
+        "updatedAt",
+        "pickupAddress",
+        "pickupLat",
+        "pickupLng"
+      ]
+    },
+    "timestamp": "2026-02-18T23:36:08.739842"
+  },
+  {
+    "action": "update_profile",
+    "details": {},
+    "page": "/dashboard/farmer/profile",
+    "timestamp": "2026-02-18T23:36:08.963424",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:40:02.962634",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "avatarUrl",
+        "createdAt",
+        "email",
+        "farmSize",
+        "farmType",
+        "id",
+        "isVerified",
+        "lastLogin",
+        "location",
+        "locationLat",
+        "locationLng",
+        "name",
+        "phone",
+        "preferences",
+        "profileData",
+        "role",
+        "stats",
+        "updatedAt",
+        "pickupAddress",
+        "pickupLat",
+        "pickupLng"
+      ]
+    },
+    "timestamp": "2026-02-18T23:43:50.296655"
+  },
+  {
+    "action": "update_profile",
+    "details": {},
+    "page": "/dashboard/farmer/profile",
+    "timestamp": "2026-02-18T23:43:50.562341",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:45:07.959908",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-profile",
+    "timestamp": "2026-02-18T23:46:01.334702",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "avatarUrl",
+        "bio",
+        "companyName",
+        "createdAt",
+        "deliveryAddress",
+        "deliveryLat",
+        "deliveryLng",
+        "email",
+        "farmSize",
+        "farmType",
+        "gstin",
+        "id",
+        "isVerified",
+        "lastLogin",
+        "location",
+        "locationLat",
+        "locationLng",
+        "name",
+        "phone",
+        "preferences",
+        "profileData",
+        "role",
+        "stats",
+        "updatedAt",
+        "upiId",
+        "pickupAddress",
+        "pickupLat",
+        "pickupLng"
+      ]
+    },
+    "timestamp": "2026-02-18T23:46:27.957491"
+  },
+  {
+    "action": "update_profile",
+    "details": {},
+    "page": "/dashboard/farmer/profile",
+    "timestamp": "2026-02-18T23:46:28.013106",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "farmer-dashboard-profile",
+    "timestamp": "2026-02-18T23:46:34.941225",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:50:42.979732",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:55:22.970998",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "page_view",
+    "details": {},
+    "page": "profile",
+    "timestamp": "2026-02-18T23:55:34.965616",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "avatarUrl",
+        "bio",
+        "companyName",
+        "createdAt",
+        "deliveryAddress",
+        "deliveryLat",
+        "deliveryLng",
+        "email",
+        "farmSize",
+        "farmType",
+        "gstin",
+        "id",
+        "isVerified",
+        "lastLogin",
+        "location",
+        "locationLat",
+        "locationLng",
+        "name",
+        "phone",
+        "preferences",
+        "profileData",
+        "role",
+        "stats",
+        "updatedAt",
+        "upiId"
+      ]
+    },
+    "timestamp": "2026-02-18T23:57:11.171514"
+  },
+  {
+    "action": "update_profile",
+    "details": {},
+    "page": "/dashboard/farmer/profile",
+    "timestamp": "2026-02-18T23:57:11.527678",
+    "ip_address": "127.0.0.1"
+  },
+  {
+    "action": "update_profile",
+    "details": {
+      "fields_updated": [
+        "avatarUrl",
+        "bio",
+        "companyName",
+        "createdAt",
+        "deliveryAddress",
+        "deliveryLat",
+        "deliveryLng",
+        "email",
+        "farmSize",
+        "farmType",
+        "gstin",
+        "id",
+        "isVerified",
+        "lastLogin",
+        "location",
+        "locationLat",
+        "locationLng",
+        "name",
+        "phone",
+        "preferences",
+        "role",
+        "updatedAt",
+        "upiId",
+        "pickupAddress",
+        "pickupLat",
+        "pickupLng"
+      ]
+    },
+    "timestamp": "2026-02-18T23:57:50.089329"
+  },
+  {
+    "action": "update_profile",
+    "details": {},
+    "page": "/dashboard/farmer/profile",
+    "timestamp": "2026-02-18T23:57:50.437116",
+    "ip_address": "127.0.0.1"
+  }
+]

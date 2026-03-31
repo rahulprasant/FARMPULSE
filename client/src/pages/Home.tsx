@@ -1,12 +1,14 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { Sprout, Truck, ShoppingCart, ArrowRight, Leaf, ShieldCheck, BarChart3 } from "lucide-react";
-import heroImage from "@assets/generated_images/aerial_smart_farm_view.png";
-import farmerImage from "@assets/generated_images/modern_farmer_with_tablet.png";
-import distributorImage from "@assets/generated_images/clean_agricultural_warehouse.png";
-import consumerImage from "@assets/generated_images/fresh_organic_produce.png";
+
+// Dynamically import images to catch errors
+const farmerImage = new URL("../../../attached_assets/generated_images/modern_farmer_with_tablet.png", import.meta.url).href;
+const distributorImage = new URL("../../../attached_assets/generated_images/clean_agricultural_warehouse.png", import.meta.url).href;
+const consumerImage = new URL("../../../attached_assets/generated_images/fresh_organic_produce.png", import.meta.url).href;
 
 export default function Home() {
+  console.log("Home component rendering", { farmerImage, distributorImage, consumerImage });
   return (
     <div className="min-h-screen bg-background font-sans">
       {/* Navigation */}
@@ -16,7 +18,7 @@ export default function Home() {
             <div className="bg-primary p-2 rounded-lg text-white">
               <Sprout className="h-6 w-6" />
             </div>
-            <span className="text-2xl font-bold tracking-tight text-primary-foreground">AgriConnect</span>
+            <span className="text-2xl font-bold tracking-tight text-primary">FARMPULSE</span>
           </div>
           <div className="hidden md:flex items-center gap-8 text-sm font-medium text-muted-foreground">
             <a href="#features" className="hover:text-primary transition-colors">Features</a>
@@ -33,23 +35,14 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
-        <div className="absolute inset-0 -z-10">
-          <img 
-            src={heroImage} 
-            alt="Smart Farm" 
-            className="w-full h-full object-cover opacity-20"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/50 to-background" />
-        </div>
-
-        <div className="max-w-7xl mx-auto px-6 text-center">
+        <div className="max-w-7xl mx-auto px-6 text-center relative z-10">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary font-medium text-sm mb-8 animate-in fade-in slide-in-from-bottom-4 duration-700">
             <Leaf className="h-4 w-4" />
             <span>The Future of Agriculture is Here</span>
           </div>
           
           <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-foreground mb-6 max-w-4xl mx-auto animate-in fade-in slide-in-from-bottom-6 duration-700 delay-100">
-            Connecting <span className="text-primary">Farmers</span>, Distributors, & Consumers.
+            Connecting <span className="text-primary">Farmers</span>, Distributors & Consumers.
           </h1>
           
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-10 animate-in fade-in slide-in-from-bottom-6 duration-700 delay-200">
@@ -80,7 +73,7 @@ export default function Home() {
 
           <div className="grid md:grid-cols-3 gap-8">
             {/* Farmer Card */}
-            <Link href="/dashboard/farmer">
+            <Link href="/login/farmer">
               <div className="group relative overflow-hidden rounded-3xl bg-background border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/10 cursor-pointer h-full">
                 <div className="h-48 overflow-hidden">
                   <img src={farmerImage} alt="Farmer" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
@@ -97,14 +90,14 @@ export default function Home() {
                     Access AI crop recommendations, real-time weather alerts, and direct market connection.
                   </p>
                   <div className="flex items-center text-primary font-medium group-hover:translate-x-1 transition-transform">
-                    View Dashboard <ArrowRight className="ml-2 h-4 w-4" />
+                    Login / Sign Up <ArrowRight className="ml-2 h-4 w-4" />
                   </div>
                 </div>
               </div>
             </Link>
 
             {/* Distributor Card */}
-            <Link href="/dashboard/distributor">
+            <Link href="/login/distributor">
               <div className="group relative overflow-hidden rounded-3xl bg-background border border-border hover:border-secondary/50 transition-all duration-300 hover:shadow-2xl hover:shadow-secondary/10 cursor-pointer h-full">
                 <div className="h-48 overflow-hidden">
                   <img src={distributorImage} alt="Distributor" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
@@ -121,14 +114,14 @@ export default function Home() {
                     Manage inventory, track shipments, and connect with retailers efficiently.
                   </p>
                   <div className="flex items-center text-secondary font-medium group-hover:translate-x-1 transition-transform">
-                    View Dashboard <ArrowRight className="ml-2 h-4 w-4" />
+                    Login / Sign Up <ArrowRight className="ml-2 h-4 w-4" />
                   </div>
                 </div>
               </div>
             </Link>
 
             {/* Consumer Card */}
-            <Link href="/dashboard/consumer">
+            <Link href="/login/consumer">
               <div className="group relative overflow-hidden rounded-3xl bg-background border border-border hover:border-chart-3/50 transition-all duration-300 hover:shadow-2xl hover:shadow-chart-3/10 cursor-pointer h-full">
                 <div className="h-48 overflow-hidden">
                   <img src={consumerImage} alt="Consumer" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
@@ -145,7 +138,7 @@ export default function Home() {
                     Compare prices, find fresh local produce, and track market trends instantly.
                   </p>
                   <div className="flex items-center text-chart-3 font-medium group-hover:translate-x-1 transition-transform">
-                    View Dashboard <ArrowRight className="ml-2 h-4 w-4" />
+                    Login / Sign Up <ArrowRight className="ml-2 h-4 w-4" />
                   </div>
                 </div>
               </div>

@@ -1,11 +1,22 @@
-import express, { type Request, Response, NextFunction } from "express";
-import { registerRoutes } from "./routes";
-import { serveStatic } from "./static";
+import "dotenv/config";
+import express, { Request, Response, NextFunction } from "express";
+import { registerRoutes } from "./routes.ts";
+import cors from "cors";
+import { serveStatic } from "./static.ts";
 import { createServer } from "http";
 import session from "express-session";
-import { setupAuth } from "./auth";
+import { setupAuth } from "./auth.ts";
+import { requestLogger, handleErrors } from "./middleware.ts";
 
 const app = express();
+
+// CORS setup: allow credentials and frontend origin
+app.use(
+  cors({
+    origin: ["http://localhost:5173", "http://localhost:5174", "http://127.0.0.1:5173", "http://127.0.0.1:5174", "http://localhost:3000", "http://localhost:5000"], // add your frontend dev/prod URLs here
+    credentials: true,
+  })
+);
 const httpServer = createServer(app);
 
 declare module "http" {
@@ -16,7 +27,7 @@ declare module "http" {
 
 app.use(
   express.json({
-    verify: (req, _res, buf) => {
+    verify: (req: any, _res: any, buf: any) => {
       req.rawBody = buf;
     },
   }),
@@ -26,7 +37,7 @@ app.use(express.urlencoded({ extended: false }));
 
 app.use(
   session({
-    secret: process.env.SESSION_SECRET || "agriconnect-secret-key-change-in-production",
+    secret: process.env.SESSION_SECRET || "farmpulse-secret-key-change-in-production",
     resave: false,
     saveUninitialized: false,
     cookie: {
@@ -53,42 +64,14 @@ export function log(message: string, source = "express") {
   console.log(`${formattedTime} [${source}] ${message}`);
 }
 
-app.use((req, res, next) => {
-  const start = Date.now();
-  const path = req.path;
-  let capturedJsonResponse: Record<string, any> | undefined = undefined;
-
-  const originalResJson = res.json;
-  res.json = function (bodyJson, ...args) {
-    capturedJsonResponse = bodyJson;
-    return originalResJson.apply(res, [bodyJson, ...args]);
-  };
-
-  res.on("finish", () => {
-    const duration = Date.now() - start;
-    if (path.startsWith("/api")) {
-      let logLine = `${req.method} ${path} ${res.statusCode} in ${duration}ms`;
-      if (capturedJsonResponse) {
-        logLine += ` :: ${JSON.stringify(capturedJsonResponse)}`;
-      }
-
-      log(logLine);
-    }
-  });
-
-  next();
-});
+// Add request logging middleware
+app.use(requestLogger);
 
 (async () => {
   await registerRoutes(httpServer, app);
 
-  app.use((err: any, _req: Request, res: Response, _next: NextFunction) => {
-    const status = err.status || err.statusCode || 500;
-    const message = err.message || "Internal Server Error";
-
-    res.status(status).json({ message });
-    throw err;
-  });
+  // Global error handler - must be registered after all routes
+  app.use(handleErrors);
 
   // importantly only setup vite in development and after
   // setting up all the other routes so the catch-all route
@@ -105,14 +88,18 @@ app.use((req, res, next) => {
   // this serves both the API and the client.
   // It is the only port that is not firewalled.
   const port = parseInt(process.env.PORT || "5000", 10);
-  httpServer.listen(
-    {
-      port,
-      host: "0.0.0.0",
-      reusePort: true,
-    },
-    () => {
-      log(`serving on port ${port}`);
-    },
-  );
-})();
+  const host = process.env.HOST || "127.0.0.1";
+  
+  // reusePort is not supported on Windows
+  const listenOptions: any = { port, host };
+  if (process.platform !== "win32") {
+    listenOptions.reusePort = true;
+  }
+  
+  httpServer.listen(listenOptions, () => {
+    log(`serving on port ${port}`);
+  });
+})().catch(err => {
+  console.error("Server startup error:", err);
+  process.exit(1);
+});

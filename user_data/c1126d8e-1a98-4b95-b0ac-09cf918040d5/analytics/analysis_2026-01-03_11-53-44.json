@@ -1,0 +1,47 @@
+{
+  "summary": "Good progress! With 7 activities, you're actively engaging with the platform. Keep going to unlock more personalized recommendations.",
+  "recommendations": [
+    {
+      "type": "tip",
+      "title": "Compare Prices",
+      "description": "Use our price comparison tool to find the best deals.",
+      "priority": "low"
+    },
+    {
+      "type": "action",
+      "title": "Save Your Favorites",
+      "description": "Mark products as favorites for quick access and price alerts.",
+      "priority": "medium"
+    }
+  ],
+  "insights": [
+    {
+      "icon": "activity",
+      "text": "Your activity score: 21/100"
+    }
+  ],
+  "patterns": {
+    "most_common_actions": {
+      "page_view": 6,
+      "view_analytics": 1
+    },
+    "most_visited_pages": {
+      "consumer-dashboard-trends": 2,
+      "consumer-dashboard-ai-insights": 1,
+      "consumer-dashboard": 1,
+      "consumer-dashboard-orders": 1,
+      "/dashboard/consumer/ai-insights": 1
+    },
+    "peak_activity_hours": [
+      {
+        "hour": 11,
+        "count": 7
+      }
+    ],
+    "total_activities": 7,
+    "unique_action_types": 2
+  },
+  "engagement_score": 34,
+  "activity_trend": "increasing",
+  "generated_at": "2026-01-03T11:53:44.628086"
+}

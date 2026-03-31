@@ -1,0 +1,11 @@
+{
+  "cart": [],
+  "wishlist": [],
+  "orderHistory": [],
+  "savedAddresses": [],
+  "preferences": {
+    "preferredCategories": [],
+    "dietaryRestrictions": []
+  },
+  "createdAt": "2026-01-05T06:20:04.979169+00:00"
+}
